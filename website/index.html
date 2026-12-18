@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyxline DT · Development Tools for Windows</title>
+<meta name="description" content="Nyxline DT: a free code editor, terminal, Git panel and 17 dev tools in one Windows app. Made for scripters, including Roblox / Luau devs.">
+<meta property="og:title" content="Nyxline DT · Development Tools for Windows">
+<meta property="og:description" content="Nyxline DT: a free code editor, terminal, Git panel and 17 dev tools in one Windows app. Made for scripters, including Roblox / Luau devs.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/editor.webp">
+<meta name="theme-color" content="#121212">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#121212}
+a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
+</style>
+<style>html{scroll-behavior:smooth} img{max-width:100%;height:auto} #copyKey:hover{border-color:#f2b544 !important}</style>
+</head>
+<body>
+<div style="min-width: 0; background: #121212; color: #e7e4dc; font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif; font-size: 17px; line-height: 1.6">
+<div style="max-width: 1080px; margin: 0 auto; padding: 0 28px">
+
+  <!-- top line -->
+  <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 26px 0; border-bottom: 1px solid #2a2a2a; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
+    <span style="color: #e7e4dc; font-weight: 600">nyxline<span style="color: #8f8a80; font-weight: 400"> / development tools</span></span>
+    <span style="display: flex; flex-wrap: wrap; gap: 4px 22px">
+      <a href="#whats-in-it" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">what's in it</a>
+      <a href="#pricing" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">pricing</a>
+      <a href="#your-key" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">your key</a>
+      <a href="#download" style="color: #f2b544; padding: 10px 0">download</a>
+    </span>
+  </header>
+
+  <!-- intro -->
+  <section style="padding: 72px 0 40px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end">
+    <div style="flex: 3 1 520px; min-width: 0">
+      <h1 style="margin: 0; font-weight: 600; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; letter-spacing: -0.02em; color: #f4f1ea">A code editor, a terminal and a drawer full of dev tools, in one Windows app.</h1>
+    </div>
+    <div style="flex: 2 1 320px; min-width: 0; color: #b9b4aa; font-size: 16.5px">
+      <p style="margin: 0">I made Nyxline because I was tired of switching between my editor, a terminal and five browser tabs of "online JSON formatter" while scripting. So I put it all in one place. The core app is free; a couple of cheap plans add more tools and an AI assistant.</p>
+      <p style="margin: 18px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px"><a href="#download">Download v1.0 for Windows</a><span style="color: #8f8a80">  ·  </span><a href="https://github.com/upcosmo2-lab/nyxline/releases">GitHub</a><span style="color: #8f8a80">  ·  Sphrix</span></p>
+    </div>
+  </section>
+
+  <!-- screenshot -->
+  <figure style="margin: 0 0 12px">
+    <img src="assets/editor.webp" width="1440" height="880" alt="Nyxline with a Roblox Lua script open, the file explorer on the left and a terminal underneath" style="display: block; width: 100%; height: auto; border: 1px solid #2a2a2a; border-radius: 6px">
+    <figcaption style="margin-top: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">The editor with a server script open and npm running in the terminal below.</figcaption>
+  </figure>
+
+  <!-- what's in it -->
+  <section id="whats-in-it" style="padding: 80px 0 24px">
+    <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## what's in it</h2>
+    <dl style="margin: 0">
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+        <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Editor</dt>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">Built on Monaco, the engine inside VS Code. Tabs, multi-cursor, find and replace, a file tree you can drag files around in, and search across the whole folder. It reopens your last folder and files when you launch it.</dd>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+        <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Terminal</dt>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">cmd or PowerShell under your code, as many tabs as you want. F5 runs whatever file you have open (Node, Python, Lua and others), and there's a picker for your npm scripts.</dd>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+        <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Git</dt>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">Stage, commit, pull, push, switch branches. Click a changed file and you get a side-by-side diff against your last commit. Needs Git for Windows installed.</dd>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+        <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Snippets</dt>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">Highlight some code, save it, find it later by name or tag, drop it into any file. Comes with a few to start, including a RemoteEvent setup.</dd>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
+        <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Dev utilities</dt>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">17 small tools that each open in a tab. They work offline, so whatever you paste stays on your PC.</dd>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a">
+        <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">AI assistant <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 500; color: #f2b544">pro</span></dt>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">Plug in your own API key (Anthropic, OpenAI, NVIDIA, OpenRouter or a local model) and ask about your code, explain or fix a selection, or check a whole file. When it spots a mistake it shows you the line and asks: change it, or keep yours.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- utilities list -->
+  <section style="padding: 8px 0 24px">
+    <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2px 32px; font-family: 'IBM Plex Mono', monospace; font-size: 14.5px; color: #c9c5bc">
+      <li style="padding: 7px 0"><span style="color: #6f6a61">01 </span>JSON formatter</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">02 </span>Regex tester</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">03 </span>Base64</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">04 </span>URL encode / decode</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">05 </span>Color converter + contrast</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">06 </span>Diff checker</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">07 </span>Hashes (SHA, MD5)</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">08 </span>UUIDs + passwords</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">09 </span>Timestamp converter</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">10 </span>JWT decoder</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">11 </span>Case converter</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">12 </span>Lorem + text stats</li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">13 </span><span style="color: #f2b544">Roblox / Luau helpers</span> <span style="color: #6f6a61; font-size: 12px">basic</span></li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">14 </span>Number bases <span style="color: #6f6a61; font-size: 12px">basic</span></li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">15 </span>Cron explainer <span style="color: #6f6a61; font-size: 12px">basic</span></li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">16 </span>HTML entities <span style="color: #6f6a61; font-size: 12px">basic</span></li>
+      <li style="padding: 7px 0"><span style="color: #6f6a61">17 </span>Markdown preview <span style="color: #6f6a61; font-size: 12px">basic</span></li>
+    </ol>
+  </section>
+
+  <!-- roblox -->
+  <section style="padding: 72px 0 24px; display: flex; flex-wrap: wrap; gap: 32px 56px">
+    <div style="flex: 1 1 360px; min-width: 0">
+      <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## if you script on roblox</h2>
+      <p style="margin: 0; color: #c9c5bc">That's mostly what I use it for. Lua highlighting works out of the box. With Basic, the Roblox helper turns hex colors into Color3, numbers into Vector3 and CFrame, and JSON into Luau tables. Roblox API autocomplete is the next big thing I'm working on.</p>
+    </div>
+    <div style="flex: 1 1 440px; min-width: 0; align-self: center; padding: 20px 22px; background: #0c0c0c; border: 1px solid #2a2a2a; border-radius: 6px; overflow-x: auto; font-family: 'IBM Plex Mono', monospace; font-size: 13.5px; line-height: 1.8; color: #d8d4cb; white-space: nowrap">
+      <div style="color: #6f6a61">-- before: googling "hex to color3"</div>
+      <div style="color: #6f6a61">-- after: paste #F2B544 into the helper</div>
+      <div>part.Color = Color3.fromRGB(<span style="color: #f2b544">242</span>, <span style="color: #f2b544">181</span>, <span style="color: #f2b544">68</span>)</div>
+    </div>
+  </section>
+
+  <!-- second screenshot -->
+  <figure style="margin: 56px 0 12px">
+    <img src="assets/tools.webp" width="1440" height="880" loading="lazy" alt="The dev utilities list in the sidebar with the regex tester open in a tab" style="display: block; width: 100%; height: auto; border: 1px solid #2a2a2a; border-radius: 6px">
+    <figcaption style="margin-top: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">Utilities live in the sidebar and open as tabs next to your code.</figcaption>
+  </figure>
+
+  <!-- pricing -->
+  <section id="pricing" style="padding: 80px 0 24px">
+    <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## pricing</h2>
+    <p style="margin: 0 0 20px; color: #c9c5bc; max-width: 680px">Monthly, cancel any time. Checkout and receipts are handled by Polar, and your license key is emailed to you right after you pay.</p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 24px 0; border-top: 1px solid #2a2a2a; align-items: baseline">
+      <div style="flex: 0 0 220px"><div style="font-weight: 600; color: #f4f1ea; font-size: 19px">Free</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">$0</div></div>
+      <div style="flex: 1 1 360px; min-width: 0; color: #c9c5bc">The editor, terminal, Git, 12 utilities and up to 15 snippets. No account, no key.</div>
+      <a href="#download" style="flex: 0 0 auto; color: #e7e4dc; font-family: 'IBM Plex Mono', monospace; font-size: 14px; padding: 10px 0">download</a>
+    </div>
+
+    <div id="community-key" style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 24px 0; border-top: 1px solid #2a2a2a; align-items: baseline">
+      <div style="flex: 0 0 220px"><div style="font-weight: 600; color: #f4f1ea; font-size: 19px">Community key</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">free, never expires</div></div>
+      <div style="flex: 1 1 360px; min-width: 0; color: #c9c5bc">
+        <div>Free, plus unlimited snippets and extra themes. In Nyxline, click the plan name in the bottom-right corner, paste this key and press Activate.</div>
+        <div style="margin-top: 12px; padding: 10px 12px; background: #0c0c0c; border: 1px solid #2a2a2a; border-radius: 4px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.5; color: #d8d4cb; word-break: break-all; user-select: all">NYX-COMMUNITY-eyJ0IjoiY29tbXVuaXR5IiwibiI6IlB1YmxpYyIsImlkIjoiYjA5OTNkOTE0MWEyIiwiaWF0IjoxNzk3Mzg3MDkyfQ.KLmj4SHPAHNcaAutSFf03otZTZbRfXlEdYVWUuMXf6XgKe_IkC1cLTy4NVY-0IYxpzOEytsaIecD1xRA-WYzBA</div>
+      </div>
+      <button type="button" id="copyKey" style="flex: 0 0 auto; background: transparent; border: 1px solid #3a3a3a; color: #e7e4dc; padding: 11px 18px; border-radius: 4px; font-family: 'IBM Plex Sans', sans-serif; font-size: 15px; cursor: pointer">Copy key</button>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 24px 0; border-top: 1px solid #2a2a2a; align-items: baseline">
+      <div style="flex: 0 0 220px"><div style="font-weight: 600; color: #f4f1ea; font-size: 19px">Basic</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">$5 / month</div></div>
+      <div style="flex: 1 1 360px; min-width: 0; color: #c9c5bc">Everything in Free, plus all 17 utilities (including the Roblox / Luau helpers), unlimited snippets, project templates and extra themes.</div>
+        <span style="flex: 0 0 auto; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80; padding: 11px 0">opens soon</span>
+      
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 24px 0; border-top: 1px solid #2a2a2a; align-items: baseline">
+      <div style="flex: 0 0 220px"><div style="font-weight: 600; color: #f4f1ea; font-size: 19px">Pro</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">$10 / month</div></div>
+      <div style="flex: 1 1 360px; min-width: 0; color: #c9c5bc">Everything in Basic, plus the AI assistant: chat about your code, explain or fix a selection, and check files for mistakes. Runs on your own API key, so you pay your AI provider for what you use.</div>
+        <span style="flex: 0 0 auto; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80; padding: 11px 0">opens soon</span>
+      
+    </div>
+
+    <div style="padding: 22px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a; color: #8f8a80; font-size: 15.5px">
+      <span style="color: #b9b4aa; font-weight: 600">Max, Ultra and Business</span> (auto-checking on every save, an AI agent mode, a new interface, team workspaces) are coming later. I'll open them once enough of you tell me Basic and Pro are worth it.
+    </div>
+  </section>
+
+  <!-- your key -->
+  <section id="your-key" style="padding: 72px 0 24px">
+    <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## already subscribed?</h2>
+    <ol style="margin: 0; padding: 0 0 0 22px; color: #c9c5bc; display: flex; flex-direction: column; gap: 10px; max-width: 760px">
+      <li>Find your license key in the email Polar sent after checkout.</li>
+      <li>In Nyxline, click the plan name in the bottom-right corner, paste the key and press <span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #f4f1ea">Activate</span>.</li>
+      <li>Lost the email, want to switch plans or cancel? Sign in to your account with the email you paid with.</li>
+    </ol>
+    <div style="margin-top: 22px">
+        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">account page opens soon</span>
+      
+    </div>
+  </section>
+
+  <!-- shortcuts -->
+  <section style="padding: 72px 0 24px">
+    <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## keys worth knowing</h2>
+    <div style="overflow-x: auto">
+      <table style="width: 100%; border-collapse: collapse; font-size: 16px">
+        <tbody>
+          <tr style="border-top: 1px solid #2a2a2a"><td style="padding: 12px 24px 12px 0; width: 260px; font-family: 'IBM Plex Mono', monospace; font-size: 14.5px; color: #f4f1ea; white-space: nowrap">Ctrl + P</td><td style="padding: 12px 0; color: #c9c5bc">go to a file by typing part of its name</td></tr>
+          <tr style="border-top: 1px solid #2a2a2a"><td style="padding: 12px 24px 12px 0; font-family: 'IBM Plex Mono', monospace; font-size: 14.5px; color: #f4f1ea; white-space: nowrap">Ctrl + Shift + P</td><td style="padding: 12px 0; color: #c9c5bc">every command in the app, searchable</td></tr>
+          <tr style="border-top: 1px solid #2a2a2a"><td style="padding: 12px 24px 12px 0; font-family: 'IBM Plex Mono', monospace; font-size: 14.5px; color: #f4f1ea; white-space: nowrap">Ctrl + `</td><td style="padding: 12px 0; color: #c9c5bc">show or hide the terminal</td></tr>
+          <tr style="border-top: 1px solid #2a2a2a"><td style="padding: 12px 24px 12px 0; font-family: 'IBM Plex Mono', monospace; font-size: 14.5px; color: #f4f1ea; white-space: nowrap">F5</td><td style="padding: 12px 0; color: #c9c5bc">run the file you're looking at</td></tr>
+          <tr style="border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a"><td style="padding: 12px 24px 12px 0; font-family: 'IBM Plex Mono', monospace; font-size: 14.5px; color: #f4f1ea; white-space: nowrap">Ctrl + Alt + R</td><td style="padding: 12px 0; color: #c9c5bc">have the AI check the current file (Pro)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- rough edges -->
+  <section id="rough-edges" style="padding: 72px 0 24px">
+    <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## rough edges (it's v1)</h2>
+    <ul style="margin: 0; padding: 0 0 0 20px; color: #c9c5bc; display: flex; flex-direction: column; gap: 10px">
+      <li>Windows will probably show a SmartScreen warning the first time, because the app isn't code-signed. Click "More info", then "Run anyway".</li>
+      <li>The terminal can't run full-screen programs like vim yet. A proper terminal is being worked on.</li>
+      <li>The AI assistant needs your own API key, and your code is sent to the provider you pick when you ask it something.</li>
+      <li>Windows only for now.</li>
+    </ul>
+  </section>
+
+  <!-- download -->
+  <section id="download" style="margin: 72px 0 0; padding: 40px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a; display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: center; justify-content: space-between">
+    <div style="min-width: 0">
+      <h2 style="margin: 0; font-weight: 600; font-size: 30px; letter-spacing: -0.015em; color: #f4f1ea">Nyxline Development Tools v1.0</h2>
+      <p style="margin: 6px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">Windows 10 / 11, 64-bit · free to download</p>
+    </div>
+      <a href="https://github.com/upcosmo2-lab/nyxline/releases/download/v1.0/Nyxline-DT-v1.0-win-x64.zip" style="display: inline-block; background: #f2b544; color: #161106; text-decoration: none; font-weight: 600; padding: 14px 22px; border-radius: 4px; font-size: 16px">Download .zip</a>
+  </section>
+  <p style="margin: 10px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">Unzip it anywhere and open "Nyxline DT".</p>
+
+  <footer style="padding: 64px 0 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">
+    <span>made by Sphrix</span>
+    <span>december 2026</span>
+  </footer>
+
+</div>
+</div>
+<script>
+document.getElementById('copyKey').addEventListener('click', function () {
+  var b = this, key = 'NYX-COMMUNITY-eyJ0IjoiY29tbXVuaXR5IiwibiI6IlB1YmxpYyIsImlkIjoiYjA5OTNkOTE0MWEyIiwiaWF0IjoxNzk3Mzg3MDkyfQ.KLmj4SHPAHNcaAutSFf03otZTZbRfXlEdYVWUuMXf6XgKe_IkC1cLTy4NVY-0IYxpzOEytsaIecD1xRA-WYzBA';
+  var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy key'; }, 2000); };
+  if (navigator.clipboard) navigator.clipboard.writeText(key).then(done, done); else done();
+});
+</script>
+</body>
+</html>
