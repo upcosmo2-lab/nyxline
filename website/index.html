@@ -26,12 +26,13 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
 
   <!-- top line -->
   <header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding: 26px 0; border-bottom: 1px solid #2a2a2a; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
-    <span style="color: #e7e4dc; font-weight: 600">nyxline<span style="color: #8f8a80; font-weight: 400"> / development tools</span></span>
+    <span style="color: #e7e4dc; font-weight: 600"><img src="assets/logo.svg" width="22" height="22" alt="" style="vertical-align: -5px; margin-right: 10px">nyxline<span style="color: #8f8a80; font-weight: 400"> / development tools</span></span>
     <span style="display: flex; flex-wrap: wrap; gap: 4px 22px">
       <a href="#whats-in-it" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">what's in it</a>
       <a href="#screenshots" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">screenshots</a>
       <a href="#pricing" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">pricing</a>
       <a href="#your-key" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">your key</a>
+      <a href="/roadmap" style="color: #b9b4aa; text-decoration: none; padding: 10px 0">roadmap</a>
       <a href="#download" style="color: #f2b544; padding: 10px 0">download</a>
     </span>
   </header>
@@ -63,7 +64,7 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
         <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Terminal</dt>
-        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">cmd or PowerShell under your code, as many tabs as you want. F5 runs the file you have open in any of 14 languages, and there's a picker for your npm scripts.</dd>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">A real terminal: PowerShell, Command Prompt, Git Bash or WSL, in tabs or side by side, with colors and full-screen programs like vim. F5 runs the file you have open, and there's a picker for your npm scripts.</dd>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
         <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Website preview</dt>
@@ -79,7 +80,7 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
         <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Git</dt>
-        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">Stage, commit, pull, push, switch branches. Click a changed file and you get a side-by-side diff against your last commit. Needs Git for Windows installed.</dd>
+        <dd style="flex: 1 1 420px; min-width: 0; margin: 0; color: #c9c5bc">Stage, commit, pull, push and switch branches. Changes show next to the code, so you can stage or undo one change at a time. See who changed a line, browse history, stash work and fix merge conflicts with one click. Needs Git for Windows installed.</dd>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 22px 0; border-top: 1px solid #2a2a2a">
         <dt style="flex: 0 0 220px; font-weight: 600; color: #f4f1ea">Snippets</dt>
@@ -133,56 +134,109 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
   </section>
 
   <!-- screenshots -->
+  <!-- new in 1.4 -->
+  <section id="new" style="padding: 80px 0 24px">
+    <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## new in 1.4</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-start">
+      <ul style="flex: 1 1 420px; min-width: 0; margin: 0; padding: 0 0 0 20px; color: #c9c5bc; display: flex; flex-direction: column; gap: 10px">
+        <li><b style="color: #f4f1ea; font-weight: 600">A real terminal.</b> Tabs, split view, colors and full-screen programs, with PowerShell, Command Prompt, Git Bash or WSL.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Updates itself.</b> New versions install with one click. "Install on this PC" adds Start menu and desktop shortcuts.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Git you can see.</b> Change markers next to the code, stage or undo one change, who-changed-this-line, history, branches, stash and merge-conflict buttons.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Your keys, your way.</b> Change any shortcut, or turn on Vim mode.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Import from VS Code.</b> Settings, theme, shortcuts and snippets come over in one click.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Settings sync and profiles.</b> The same setup on every PC, and separate setups for Roblox and web work.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Notebooks.</b> Open .ipynb files and run Python cells with charts and tables.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Roblox starter projects.</b> A working game template with Rojo, which Nyxline installs and runs for you.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Remote SSH.</b> Edit files on your server and open a terminal on it.</li>
+        <li><b style="color: #f4f1ea; font-weight: 600">Live Share.</b> Code in the same file as a teammate and see each other’s cursors.</li>
+      </ul>
+      <figure style="flex: 1 1 420px; min-width: 0; margin: 0">
+        <video controls preload="none" poster="assets/tutorial-poster.webp" style="display: block; width: 100%; height: auto; border: 1px solid #2a2a2a; border-radius: 6px; background: #0c0c0c" aria-label="A two-minute tour of Nyxline DT">
+          <source src="assets/tutorial.mp4" type="video/mp4">
+        </video>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">The two-minute tour.</b> Every main tool, one step at a time.</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section id="screenshots" style="padding: 80px 0 24px">
     <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## screenshots</h2>
     <p style="margin: 0 0 28px; color: #c9c5bc; max-width: 680px">Taken from the current build. Click one to see it full size; the arrow keys move between them.</p>
     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 40px 32px">
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="0" aria-label="Open screenshot: The editor" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/editor.webp" width="1400" height="880" loading="lazy" alt="The editor: A Roblox shop script with the Rojo folders in the explorer." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="0" aria-label="Open screenshot: The terminal" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/terminal.webp" width="1400" height="880" loading="lazy" alt="The terminal: Two shells side by side: a colored git graph and a test run." style="display: block; width: 100%; height: auto"></button>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">The terminal.</b> Two shells side by side: a colored git graph and a test run.</figcaption>
+      </figure>
+      <figure style="margin: 0; min-width: 0">
+        <button type="button" class="shot" data-i="1" aria-label="Open screenshot: Git changes" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/git-changes.webp" width="1400" height="880" loading="lazy" alt="Git changes: Green and blue markers show what changed. Click one to stage or undo just that change." style="display: block; width: 100%; height: auto"></button>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Git changes.</b> Green and blue markers show what changed. Click one to stage or undo just that change.</figcaption>
+      </figure>
+      <figure style="margin: 0; min-width: 0">
+        <button type="button" class="shot" data-i="2" aria-label="Open screenshot: Git history" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/git-history.webp" width="1400" height="880" loading="lazy" alt="Git history: Every commit with its files. Check one out, branch from it or revert it." style="display: block; width: 100%; height: auto"></button>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Git history.</b> Every commit with its files. Check one out, branch from it or revert it.</figcaption>
+      </figure>
+      <figure style="margin: 0; min-width: 0">
+        <button type="button" class="shot" data-i="3" aria-label="Open screenshot: Live Share" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/live-share.webp" width="1400" height="880" loading="lazy" alt="Live Share: Hosting a session. Alex’s cursor is in the file while you both type." style="display: block; width: 100%; height: auto"></button>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Live Share.</b> Hosting a session. Alex’s cursor is in the file while you both type.</figcaption>
+      </figure>
+      <figure style="margin: 0; min-width: 0">
+        <button type="button" class="shot" data-i="4" aria-label="Open screenshot: Remote SSH" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/remote-ssh.webp" width="1400" height="880" loading="lazy" alt="Remote SSH: A file on a server, open in the editor, with a terminal on the same server." style="display: block; width: 100%; height: auto"></button>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Remote SSH.</b> A file on a server, open in the editor, with a terminal on the same server.</figcaption>
+      </figure>
+      <figure style="margin: 0; min-width: 0">
+        <button type="button" class="shot" data-i="5" aria-label="Open screenshot: Notebooks" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/notebook.webp" width="1400" height="880" loading="lazy" alt="Notebooks: Python cells with output, an error and a chart." style="display: block; width: 100%; height: auto"></button>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Notebooks.</b> Python cells with output, an error and a chart.</figcaption>
+      </figure>
+      <figure style="margin: 0; min-width: 0">
+        <button type="button" class="shot" data-i="6" aria-label="Open screenshot: Keyboard shortcuts" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/shortcuts.webp" width="1400" height="880" loading="lazy" alt="Keyboard shortcuts: Change any shortcut by pressing the keys you want." style="display: block; width: 100%; height: auto"></button>
+        <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Keyboard shortcuts.</b> Change any shortcut by pressing the keys you want.</figcaption>
+      </figure>
+      <figure style="margin: 0; min-width: 0">
+        <button type="button" class="shot" data-i="7" aria-label="Open screenshot: The editor" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/editor.webp" width="1400" height="880" loading="lazy" alt="The editor: A Roblox shop script with the Rojo folders in the explorer." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">The editor.</b> A Roblox shop script with the Rojo folders in the explorer.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="1" aria-label="Open screenshot: Website preview" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/preview.webp" width="1400" height="880" loading="lazy" alt="Website preview: The site in the project's site folder, next to its HTML." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="8" aria-label="Open screenshot: Website preview" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/preview.webp" width="1400" height="880" loading="lazy" alt="Website preview: The site in the project's site folder, next to its HTML." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Website preview.</b> The site in the project's site folder, next to its HTML.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="2" aria-label="Open screenshot: Phone width" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/preview-phone.webp" width="1400" height="880" loading="lazy" alt="Phone width: The same page at 390 px, to check the mobile layout." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="9" aria-label="Open screenshot: Phone width" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/preview-phone.webp" width="1400" height="880" loading="lazy" alt="Phone width: The same page at 390 px, to check the mobile layout." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Phone width.</b> The same page at 390 px, to check the mobile layout.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="3" aria-label="Open screenshot: Run with F5" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/run.webp" width="1400" height="880" loading="lazy" alt="Run with F5: A Python script run from the editor, output in the terminal." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="10" aria-label="Open screenshot: Run with F5" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/run.webp" width="1400" height="880" loading="lazy" alt="Run with F5: A Python script run from the editor, output in the terminal." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Run with F5.</b> A Python script run from the editor, output in the terminal.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="4" aria-label="Open screenshot: Git diff" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/git.webp" width="1400" height="880" loading="lazy" alt="Git diff: A changed line shown against the last commit." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="11" aria-label="Open screenshot: Git diff" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/git.webp" width="1400" height="880" loading="lazy" alt="Git diff: A changed line shown against the last commit." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Git diff.</b> A changed line shown against the last commit.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="5" aria-label="Open screenshot: Languages" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/languages.webp" width="1400" height="880" loading="lazy" alt="Languages: Installed toolchains and their versions, with a New project button for each." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="12" aria-label="Open screenshot: Languages" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/languages.webp" width="1400" height="880" loading="lazy" alt="Languages: Installed toolchains and their versions, with a New project button for each." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Languages.</b> Installed toolchains and their versions, with a New project button for each.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="6" aria-label="Open screenshot: Themes" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/themes.webp" width="1400" height="880" loading="lazy" alt="Themes: The theme picker. Each card shows real code in that theme." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="13" aria-label="Open screenshot: Themes" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/themes.webp" width="1400" height="880" loading="lazy" alt="Themes: The theme picker. Each card shows real code in that theme." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Themes.</b> The theme picker. Each card shows real code in that theme.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="7" aria-label="Open screenshot: Light theme" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/light-theme.webp" width="1400" height="880" loading="lazy" alt="Light theme: Daylight, one of the light themes, on the same script." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="14" aria-label="Open screenshot: Light theme" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/light-theme.webp" width="1400" height="880" loading="lazy" alt="Light theme: Daylight, one of the light themes, on the same script." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Light theme.</b> Daylight, one of the light themes, on the same script.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="8" aria-label="Open screenshot: Roblox / Luau helper" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/roblox-helper.webp" width="1400" height="880" loading="lazy" alt="Roblox / Luau helper: A hex color turned into Color3, and numbers into Vector3." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="15" aria-label="Open screenshot: Roblox / Luau helper" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/roblox-helper.webp" width="1400" height="880" loading="lazy" alt="Roblox / Luau helper: A hex color turned into Color3, and numbers into Vector3." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Roblox / Luau helper.</b> A hex color turned into Color3, and numbers into Vector3.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="9" aria-label="Open screenshot: Command palette" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/commands.webp" width="1400" height="880" loading="lazy" alt="Command palette: Every command, searchable with Ctrl+Shift+P." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="16" aria-label="Open screenshot: Command palette" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/commands.webp" width="1400" height="880" loading="lazy" alt="Command palette: Every command, searchable with Ctrl+Shift+P." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Command palette.</b> Every command, searchable with Ctrl+Shift+P.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="10" aria-label="Open screenshot: Studio live sync (Ultra)" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/studio-sync.webp" width="1400" height="880" loading="lazy" alt="Studio live sync (Ultra): The pairing code and port that the Studio plugin connects with." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="17" aria-label="Open screenshot: Studio live sync (Ultra)" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/studio-sync.webp" width="1400" height="880" loading="lazy" alt="Studio live sync (Ultra): The pairing code and port that the Studio plugin connects with." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Studio live sync (Ultra).</b> The pairing code and port that the Studio plugin connects with.</figcaption>
       </figure>
       <figure style="margin: 0; min-width: 0">
-        <button type="button" class="shot" data-i="11" aria-label="Open screenshot: Customize the look (Ultra)" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/customize.webp" width="1400" height="880" loading="lazy" alt="Customize the look (Ultra): Your own text colors, background image, layout and tab style." style="display: block; width: 100%; height: auto"></button>
+        <button type="button" class="shot" data-i="18" aria-label="Open screenshot: Customize the look (Ultra)" style="display: block; width: 100%; padding: 0; border: 1px solid #2a2a2a; border-radius: 6px; overflow: hidden; background: #0c0c0c; cursor: zoom-in"><img src="assets/shots/customize.webp" width="1400" height="880" loading="lazy" alt="Customize the look (Ultra): Your own text colors, background image, layout and tab style." style="display: block; width: 100%; height: auto"></button>
         <figcaption style="margin-top: 10px; font-size: 15px; color: #c9c5bc"><b style="color: #f4f1ea; font-weight: 600">Customize the look (Ultra).</b> Your own text colors, background image, layout and tab style.</figcaption>
       </figure>
     </div>
@@ -210,9 +264,9 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
     </div>
 
     <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 24px 0; border-top: 1px solid #2a2a2a; align-items: baseline">
-      <div style="flex: 0 0 220px"><div style="font-weight: 600; color: #f4f1ea; font-size: 19px">Ultra</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">$40 / month</div></div>
+      <div style="flex: 0 0 220px"><div style="font-weight: 600; color: #f4f1ea; font-size: 19px">Ultra</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">$10 / month</div></div>
       <div style="flex: 1 1 360px; min-width: 0; color: #c9c5bc">Everything in Free, plus an AI agent that edits files across the project and runs commands (you approve each edit), AI autocomplete while you type, codebase chat that answers with file and line links, two-way Roblox Studio live sync, and your own colors, background, layout and tab style.</div>
-      <span style="flex: 0 0 auto; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80; padding: 11px 0">opens soon</span>
+      <span style="flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80; padding: 8px 0; gap: 4px">opens soon<a href="#free-key" style="font-size: 14px; color: #f2b544">got a free key?</a></span>
     </div>
 
     <div style="display: flex; flex-wrap: wrap; gap: 6px 40px; padding: 24px 0; border-top: 1px solid #2a2a2a; align-items: baseline">
@@ -224,6 +278,17 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
     <div style="padding: 22px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a; color: #8f8a80; font-size: 15.5px">
       Built an extension that changes how people work? Open a ticket in the Nyxline Discord. The best ones can earn a lifetime Ultra key.
     </div>
+  </section>
+
+  <section id="free-key" style="padding: 72px 0 24px">
+    <h2 style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; color: #8f8a80">## got a free key?</h2>
+    <p style="margin: 0 0 18px; color: #c9c5bc; max-width: 680px">We're giving out free Ultra keys over the holidays. If you have one, you don't pay anything and you don't need an account or a card.</p>
+    <ol style="margin: 0; padding: 0 0 0 22px; color: #c9c5bc; display: flex; flex-direction: column; gap: 10px; max-width: 760px">
+      <li><a href="#download" style="color: #f2b544">Download Nyxline</a>. It's the same download for everyone.</li>
+      <li>Unzip it, open "Nyxline DT" and pick Personal / Business.</li>
+      <li>Click the key icon near the bottom of the sidebar, paste your key and press <span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #f4f1ea">Activate</span>.</li>
+    </ol>
+    <p style="margin: 18px 0 0; color: #8f8a80; font-size: 15.5px; max-width: 680px">Ultra unlocks right away and stays unlocked. No key? The free plan still has almost everything.</p>
   </section>
 
   <!-- your key -->
@@ -270,12 +335,12 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
   <!-- download -->
   <section id="download" style="margin: 72px 0 0; padding: 40px 0; border-top: 1px solid #2a2a2a; border-bottom: 1px solid #2a2a2a; display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: center; justify-content: space-between">
     <div style="min-width: 0">
-      <h2 style="margin: 0; font-weight: 600; font-size: 30px; letter-spacing: -0.015em; color: #f4f1ea">Nyxline Development Tools v1.3</h2>
-      <p style="margin: 6px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">Windows 10 / 11, 64-bit · free to download</p>
+      <h2 style="margin: 0; font-weight: 600; font-size: 30px; letter-spacing: -0.015em; color: #f4f1ea">Nyxline Development Tools v1.4</h2>
+      <p style="margin: 6px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8f8a80">Windows 10 / 11, 64-bit · free to download, no payment or account</p>
     </div>
-      <a href="https://github.com/upcosmo2-lab/nyxline/releases/download/v1.3/Nyxline-DT-v1.3-win-x64.zip" style="display: inline-block; background: #f2b544; color: #161106; text-decoration: none; font-weight: 600; padding: 14px 22px; border-radius: 4px; font-size: 16px">Download .zip</a>
+      <a href="https://github.com/upcosmo2-lab/nyxline/releases/download/v1.4/Nyxline-DT-v1.4-win-x64.zip" style="display: inline-block; background: #f2b544; color: #161106; text-decoration: none; font-weight: 600; padding: 14px 22px; border-radius: 4px; font-size: 16px">Download .zip</a>
   </section>
-  <p style="margin: 10px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">Unzip it anywhere and open "Nyxline DT".</p>
+  <p style="margin: 10px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">Unzip it anywhere and open "Nyxline DT". Have an Ultra key? <a href="#free-key" style="color: #f2b544">Here's where it goes</a>.</p>
 
   <!-- employees -->
   <section id="employees" style="padding: 72px 0 0">
@@ -290,8 +355,8 @@ a{color:#f2b544;text-underline-offset:3px}a:hover{color:#ffd27a}
   </section>
 
   <footer style="padding: 64px 0 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f8a80">
-    <span>made by Sphrix</span>
-    <span>december 2026</span>
+    <span>made by Sphrix · december 2026</span>
+    <span style="display: flex; gap: 20px"><a href="/terms" style="color: #8f8a80">terms</a><a href="/privacy" style="color: #8f8a80">privacy</a><a href="/refunds" style="color: #8f8a80">refunds</a><a href="/roadmap" style="color: #8f8a80">roadmap</a></span>
   </footer>
 
 </div>

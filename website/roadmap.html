@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap · Nyxline DT</title>
+<meta name="description" content="Nyxline Roadmap.">
+<meta name="theme-color" content="#121212">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#121212;color:#c9c5bc;font-family:'IBM Plex Sans','Segoe UI',sans-serif;font-size:17px;line-height:1.68}
+a{color:#f2b544;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:#ffd27a}
+.top{max-width:1280px;margin:0 auto;padding:26px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid #2a2a2a;font-family:'IBM Plex Mono',monospace;font-size:14px}
+.top a{text-decoration:none;color:#b9b4aa}
+.brand{color:#e7e4dc !important;font-weight:600}
+.brand img{width:22px;height:22px;vertical-align:-5px;margin-right:10px}
+.brand span{color:#8f8a80;font-weight:400}
+.hero{max-width:1280px;margin:0 auto;padding:72px 40px 56px;display:grid;grid-template-columns:300px 1fr;gap:0 120px}
+.hero h1{grid-column:2;margin:0;font-weight:600;font-size:60px;line-height:1.04;letter-spacing:-.025em;color:#f4f1ea}
+.hero .eff{grid-column:2;margin:18px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#8f8a80;text-transform:uppercase;letter-spacing:.06em}
+.layout{max-width:1280px;margin:0 auto;padding:0 40px 96px;display:grid;grid-template-columns:300px 1fr;gap:0 120px}
+nav{position:sticky;top:24px;align-self:start}
+nav ol{list-style:none;margin:0;padding:0;border-top:1px solid #2a2a2a}
+nav li{border-bottom:1px solid #2a2a2a}
+nav a{display:flex;gap:18px;padding:13px 0;text-decoration:none;font-size:14.5px;line-height:1.35;color:#c9c5bc}
+nav a:hover{color:#f2b544}
+nav .n{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#8f8a80;flex:0 0 22px;padding-top:1px}
+nav .other{margin-top:28px;font-size:14px;color:#8f8a80}
+nav .other a{display:inline;padding:0;color:#f2b544;text-decoration:underline}
+article{max-width:720px}
+article>p:first-child{margin-top:0}
+section{padding-top:20px}
+h2{font-weight:600;font-size:30px;letter-spacing:-.015em;line-height:1.2;margin:36px 0 18px;color:#f4f1ea}
+h3{font-weight:600;font-size:20px;letter-spacing:-.01em;margin:30px 0 10px;color:#f4f1ea}
+p{margin:0 0 16px} ul{margin:0 0 18px;padding-left:24px} li{margin:0 0 10px}
+strong{font-weight:600;color:#e7e4dc}
+table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15.5px;line-height:1.55}
+th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid #2a2a2a}
+th{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:13px;color:#8f8a80}
+code{font-family:'IBM Plex Mono',monospace;font-size:14.5px;color:#f4f1ea;background:#1c1c1c;padding:1px 6px;border-radius:3px}
+.tw{overflow-x:auto}
+.caps{font-size:15.5px;text-transform:uppercase;letter-spacing:.01em}
+footer{border-top:1px solid #2a2a2a}
+footer div{max-width:1280px;margin:0 auto;padding:28px 40px 44px;display:flex;flex-wrap:wrap;gap:10px 28px;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#8f8a80}
+footer a{color:#8f8a80}
+@media (max-width:960px){.hero,.layout{grid-template-columns:1fr;gap:0;padding-left:24px;padding-right:24px}.hero h1{grid-column:1;font-size:42px}.hero .eff{grid-column:1}nav{position:static;margin-bottom:40px}.top{padding:20px 24px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/"><img src="assets/logo.svg" alt="">nyxline<span> / development tools</span></a><a href="/">back to the site</a></header>
+<div class="hero"><h1>Roadmap</h1><p class="eff">Updated December 22, 2026</p></div>
+<div class="layout">
+<nav aria-label="Sections"><ol><li><a href="#shipped-in-1-4"><span class="n">01</span><span>Shipped in 1.4</span></a></li><li><a href="#next-up"><span class="n">02</span><span>Next up</span></a></li><li><a href="#later"><span class="n">03</span><span>Later</span></a></li><li><a href="#suggest-a-feature"><span class="n">04</span><span>Suggest a feature</span></a></li></ol>
+<p class="other">Also see: <a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a> · <a href="/refunds">Refund Policy</a></p></nav>
+<article><p>This page shows what is already in Nyxline DT and what is being built next. Plans change based on what people ask for, so nothing here has a fixed date until it ships.</p>
+<p>Want something added or moved up? Open a ticket in the Nyxline Discord. Requests from people who use Nyxline every day get looked at first.</p><section id="shipped-in-1-4"><h2>1. Shipped in 1.4</h2><p>Released December 2026.</p><ul>
+<li><strong>Real terminal</strong> with tabs, split view, search and PowerShell, Command Prompt, Git Bash and WSL shells.</li>
+<li><strong>Automatic updates</strong> and an <strong>Install on this PC</strong> option with Start menu and desktop shortcuts.</li>
+<li><strong>Git</strong> change markers, staging single changes, inline blame, a history view, branch and stash tools, and merge-conflict buttons.</li>
+<li><strong>Keyboard shortcuts editor</strong> and <strong>Vim mode</strong>.</li>
+<li><strong>Settings sync</strong> through a private GitHub gist, and <strong>profiles</strong> for different kinds of work.</li>
+<li><strong>Jupyter notebooks</strong> with charts, tables and input.</li>
+<li><strong>Import from VS Code</strong>: settings, theme, shortcuts, snippets and Vim.</li>
+<li><strong>Roblox starter projects</strong> with Rojo, including one-click Rojo install, live sync and place-file builds.</li>
+<li><strong>Remote SSH</strong>: browse, edit and save files on a server, with a terminal on it.</li>
+<li><strong>Live Share</strong>: edit the same files together with live cursors.</li>
+</ul></section><section id="next-up"><h2>2. Next up</h2><ul>
+<li><strong>Signed installer.</strong> Removes the "Windows protected your PC" warning on first launch.</li>
+<li><strong>Live Share across the internet without setup.</strong> Today it works on the same network or over a private network app like Tailscale.</li>
+<li><strong>Remote SSH projects with full code help.</strong> Autocomplete, errors and run with F5 on the server.</li>
+<li><strong>Ultra opens for purchase,</strong> with the AI agent, AI autocomplete, codebase chat and two-way Studio sync.</li>
+</ul></section><section id="later"><h2>3. Later</h2><ul>
+<li><strong>Mac version.</strong></li>
+<li><strong>Team workspaces</strong> for the Business plan.</li>
+<li><strong>More VS Code extensions working</strong> inside Nyxline.</li>
+</ul></section><section id="suggest-a-feature"><h2>4. Suggest a feature</h2><p>Open a ticket in the Nyxline Discord with what you want and why it would help you. Bugs go there too: include what you clicked and what happened.</p></section></article>
+</div>
+<footer><div><span>© 2026 Nyxline. Made by Sphrix.</span><a href="/terms">Terms of Service</a><a href="/privacy">Privacy Policy</a><a href="/refunds">Refund Policy</a><a href="/roadmap">Roadmap</a></div></footer>
+</body></html>
